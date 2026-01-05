@@ -1,70 +1,27 @@
-# Optimización del Procesamiento de Oro — Proyecto Zyfra
+# Proyectos de Data Science
 
-## Objetivo del Proyecto
-El objetivo de este proyecto es proponer soluciones tecnológicas basadas en análisis de datos y machine learning para incrementar la eficiencia en el procesamiento de oro de la empresa Zyfra.
+Este repositorio contiene una colección de proyectos individuales de Data Science y Machine Learning, desarrollados con fines académicos y de portafolio profesional.
 
-El análisis se centra en predecir la recuperación del oro a lo largo de distintas etapas del proceso de purificación, evaluando el comportamiento de los minerales y optimizando la toma de decisiones operativas.
+Cada proyecto aborda un problema distinto utilizando técnicas de análisis de datos, modelado supervisado, evaluación de métricas y, en algunos casos, deep learning.
 
----
+## Proyectos disponibles
 
-## Datos Utilizados
-Se trabajó con tres conjuntos de datos:
-- Conjunto de entrenamiento  
-- Conjunto de prueba  
-- Dataset completo  
+1. **Optimización del Procesamiento de Oro — Zyfra**  
+   Análisis predictivo para mejorar la eficiencia en el procesamiento de oro mediante modelos de regresión y métricas especializadas.  
+   Carpeta: `01_Analisis_Predictivo_Avanzado`
 
-Los datos abarcan diversas etapas del proceso de purificación del mineral.
+2. **Predicción de Fuga de Clientes — Beta Bank**  
+   Modelo de clasificación con manejo de desequilibrio de clases para identificar clientes en riesgo de abandono.
 
-### Validación del Cálculo de Recuperación
-Durante la fase de preparación, se realizó una validación del cálculo de la recuperación del oro.  
-Se obtuvo un Error Absoluto Medio (EAM) de **120.03** respecto a los valores registrados, lo que llevó a priorizar el uso del dataset base para asegurar la confiabilidad del análisis.
+3. **Determinación del Valor de Mercado de Vehículos — Rusty Bargain**  
+   Modelos de regresión para estimar precios de vehículos priorizando precisión y velocidad.
 
----
+4. **Predicción de Pedidos de Taxis — Sweet Lift Taxi**  
+   Análisis de series temporales para predecir demanda horaria de taxis en aeropuertos.
 
-## Preprocesamiento y Análisis Exploratorio
-El tratamiento de datos incluyó:
-- Imputación de valores ausentes utilizando la mediana de cada columna.
-- Transformación de la variable temporal al formato adecuado.
-- Verificación de la consistencia entre los conjuntos de entrenamiento y prueba.
+5. **Clasificación de Imágenes y Visión Artificial — Predicción de Edad**  
+   Red neuronal convolucional con transfer learning para estimar la edad de personas a partir de imágenes.
 
-### Hallazgos Principales
-- **Oro (Au):** La pureza aumenta progresivamente desde la materia prima (7.57) hasta el concentrado final (40.02).
-- **Plata (Ag):** La concentración disminuye después de la etapa rougher, ya que no es el objetivo principal del proceso.
-- **Plomo (Pb):** Su presencia aumenta junto con la del oro, alcanzando un promedio final de 9.1.
-- **Partículas:** Se validó que el tamaño de las partículas en los conjuntos de entrenamiento y prueba presenta distribuciones similares, evitando sesgos en los modelos.
-
----
-
-## Modelado y Evaluación
-Se evaluaron modelos de regresión para predecir la recuperación del mineral.
-
-El modelo seleccionado fue **Decision Tree Regressor**, con los siguientes resultados:
-- Profundidad óptima: 9  
-- Coeficiente de determinación (R²): 0.897  
-- RMSE: 0.654  
-
-### Métrica de Evaluación Final
-La métrica principal utilizada fue el **sMAPE (Error Porcentual Absoluto Medio Simétrico)**:
-- sMAPE Rougher: 2.13%  
-- sMAPE Final: 31.65%  
-- sMAPE Total Final: 24.27%  
-
----
-
-## Conclusiones y Recomendaciones
-El error final del 24.27% se considera relevante dadas las grandes cantidades de material procesado.
-
-Se recomienda:
-- Explorar la mejora del modelo mediante el escalado de la variable objetivo.
-- Analizar el procesamiento de los residuos (tailings) para la recuperación de metales secundarios.
-- Gestionar cuidadosamente los valores atípicos, ya que, aunque fueron escalados para preservar información sobre ganancias y pérdidas, tienen un impacto significativo en los cálculos de eficiencia.
-
----
-
-## Analogía del Proceso
-Este proceso puede compararse con un sistema de filtración de agua en varias etapas: el análisis busca determinar cuánta pureza se gana en cada filtro y cuántos sedimentos se pierden, permitiendo ajustar el sistema para obtener la mayor cantidad posible de material limpio con el menor desperdicio.
-
----
-
-## Notas Finales
-Este proyecto tiene fines analíticos y educativos y busca demostrar el uso de técnicas de análisis de datos y machine learning aplicadas a procesos industriales reales.
+Cada carpeta contiene:
+- Un archivo `README.md` con la descripción del proyecto
+- Un notebook `.ipynb` con el desarrollo completo y resultados visibles
